@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply bg-peach-50 text-slate-900 font-body;
+}
+
+a {
+  @apply text-teal-600 hover:text-teal-700 transition-colors;
+}
+
+.gradient-border {
+  position: relative;
+}
+
+.gradient-border::before {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+  background: linear-gradient(135deg, theme(colors.peach.400), theme(colors.teal.400));
+  z-index: -1;
+}
+
+.card {
+  @apply bg-white rounded-3xl shadow-lg shadow-peach-100/60 border border-peach-100;
+}
+
+.section-heading {
+  @apply text-3xl font-semibold font-display text-slate-900;
+}
+
+.badge {
+  @apply inline-flex items-center rounded-full bg-teal-100 text-teal-700 text-sm font-medium px-3 py-1;
+}
+
+.sparkle-bg {
+  background-image: radial-gradient(circle at 10% 20%, rgba(255, 165, 150, 0.25) 0%, rgba(255, 165, 150, 0) 40%),
+    radial-gradient(circle at 90% 30%, rgba(20, 180, 170, 0.25) 0%, rgba(20, 180, 170, 0) 40%),
+    radial-gradient(circle at 50% 80%, rgba(255, 210, 180, 0.3) 0%, rgba(255, 210, 180, 0) 45%);
+}
